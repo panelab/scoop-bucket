@@ -1,20 +1,20 @@
 {
-    "version": "0.0.4-beta",
+    "version": "0.0.6-beta",
     "description": "GPU-rendered non-linear video editor with a multitrack timeline, color grading and an audio mixer",
     "homepage": "https://github.com/panelab/a1edit",
-    "license": "MIT",
+    "license": "GPL-3.0-only",
     "notes": "A1Edit needs the Microsoft Visual C++ 2015-2022 runtime: scoop install extras/vcredist2022",
     "suggest": {
         "Microsoft Visual C++ runtime": "extras/vcredist2022"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.4-beta/A1Edit-0.0.4-beta-windows-x64.zip",
-            "hash": "db6d513cdee85f7153e8cea9767fff2e1bd660463d82dd3eee7bc58d24de9a97"
+            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.6-beta/A1Edit-0.0.6-beta-windows-x64.zip",
+            "hash": "f51cf1884da5895d8b03e3e2a60d290f5de680b32f6fb4e35e7c6d3a2569c8d1"
         },
         "arm64": {
-            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.4-beta/A1Edit-0.0.4-beta-windows-arm64.zip",
-            "hash": "3a66ac4467f289f77a5ecd23fef71060bb578812f2148c153de8ed9256bde772"
+            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.6-beta/A1Edit-0.0.6-beta-windows-arm64.zip",
+            "hash": "d11d45f99d0dcc854f8422be4d73744b1571d1b35073315e80471c12f2e88a9d"
         }
     },
     "extract_dir": "A1Edit",
