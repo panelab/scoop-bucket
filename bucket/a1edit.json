@@ -1,5 +1,5 @@
 {
-    "version": "0.0.6-beta",
+    "version": "0.0.7-beta",
     "description": "GPU-rendered non-linear video editor with a multitrack timeline, color grading and an audio mixer",
     "homepage": "https://github.com/panelab/a1edit",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.6-beta/A1Edit-0.0.6-beta-windows-x64.zip",
-            "hash": "f51cf1884da5895d8b03e3e2a60d290f5de680b32f6fb4e35e7c6d3a2569c8d1"
+            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.7-beta/A1Edit-0.0.7-beta-windows-x64.zip",
+            "hash": "b2c9c0a0334fd14aa59bab6357c3309f244263bf3a8f376636abe116eb062003"
         },
         "arm64": {
-            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.6-beta/A1Edit-0.0.6-beta-windows-arm64.zip",
-            "hash": "d11d45f99d0dcc854f8422be4d73744b1571d1b35073315e80471c12f2e88a9d"
+            "url": "https://github.com/panelab/a1edit/releases/download/v0.0.7-beta/A1Edit-0.0.7-beta-windows-arm64.zip",
+            "hash": "613da739a76db1eb19cda698339fcf575729675d0831c419345d4121d6498c95"
         }
     },
     "extract_dir": "A1Edit",
